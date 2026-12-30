@@ -4,7 +4,7 @@ I build at the intersection of AI, software development, automation, and creativ
 
 ## Portfolio
 
-[View my interactive portfolio](https://jinwoo1699-pixel.github.io/gurman-singh-portfolio/)
+[View my interactive portfolio](https://jinwoo1699-pixel.github.io/)
 
 ## Focus
 
