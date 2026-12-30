@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Gurman Singh
 
-<!--
-**jinwoo1699-pixel/jinwoo1699-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build at the intersection of AI, software development, automation, and creative technology.
 
-Here are some ideas to get you started:
+## Portfolio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[View my interactive portfolio](https://jinwoo1699-pixel.github.io/gurman-singh-portfolio/)
+
+## Focus
+
+- AI and intelligent tools
+- Python and software engineering
+- AI agents and workflow automation
+- Creative technology and motion graphics
+
+## Contact
+
+- Email: [gurmanth@gmail.com](mailto:gurmanth@gmail.com)
